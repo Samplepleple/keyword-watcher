@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T03:40:17+00:00",
+  "checked_at": "2026-12-16T22:28:20+00:00",
   "sites": [
     {
       "url": "https://www.ptt.cc/bbs/Drama-Ticket/index.html",
@@ -10,6 +10,13 @@
     }
   ],
   "items": [
+    {
+      "found_at": "2026-12-16T22:28:20+00:00",
+      "source": "https://www.ptt.cc/bbs/Drama-Ticket/index.html",
+      "keyword": "atarayo",
+      "snippet": "[換售] 12/19 Atarayo 1F8X換任意坐席(換票優先)",
+      "link": "https://www.ptt.cc/bbs/Drama-Ticket/M.1797441590.A.7ED.html"
+    },
     {
       "found_at": "2026-11-13T10:51:40+00:00",
       "source": "https://www.ptt.cc/bbs/Drama-Ticket/index.html",
