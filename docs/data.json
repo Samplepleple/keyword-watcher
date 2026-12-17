@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T02:43:43+00:00",
+  "checked_at": "2026-12-17T08:55:20+00:00",
   "sites": [
     {
       "url": "https://www.ptt.cc/bbs/Drama-Ticket/index.html",
@@ -10,6 +10,20 @@
     }
   ],
   "items": [
+    {
+      "found_at": "2026-12-17T08:55:20+00:00",
+      "source": "https://www.ptt.cc/bbs/Drama-Ticket/index.html",
+      "keyword": "atarayo",
+      "snippet": "[換票] 12/19 美秀集團 換 12/19 Atarayo",
+      "link": "https://www.ptt.cc/bbs/Drama-Ticket/M.1797484006.A.A52.html"
+    },
+    {
+      "found_at": "2026-12-17T08:55:20+00:00",
+      "source": "https://www.ptt.cc/bbs/Drama-Ticket/index.html",
+      "keyword": "atarayo",
+      "snippet": "[售票] Atarayo ASIA TOUR in TAIPEI 2樓3600*1",
+      "link": "https://www.ptt.cc/bbs/Drama-Ticket/M.1797497636.A.350.html"
+    },
     {
       "found_at": "2026-12-17T02:43:43+00:00",
       "source": "https://www.ptt.cc/bbs/Drama-Ticket/index.html",
